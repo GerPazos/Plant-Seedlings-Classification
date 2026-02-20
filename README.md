@@ -168,8 +168,9 @@ Since removing background **could improve classification**, I tested **SAM** and
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/plant-seedlings-classification.git
-cd plant-seedlings-classification
+git clone https://github.com/GerPazos/Plant-Seedlings-Classification.git
+cd Plant-Seedlings-Classification
 
 # Install dependencies
 pip install -r requirements.txt
+```
